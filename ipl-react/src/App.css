@@ -1,0 +1,86 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background: #101b35;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.hero {
+  background: linear-gradient(120deg, #111c3c, #e34b24);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+button {
+  background: #ffb000;
+  color: #111;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.matches {
+  padding: 40px 20px;
+  text-align: center;
+  background: #f3f4f6;
+}
+
+.matches h1 {
+  margin-bottom: 30px;
+}
+
+.match-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.match-card {
+  background: white;
+  padding: 25px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #ccc;
+}
+
+.match-card h2 {
+  color: #e34b24;
+  margin-bottom: 20px;
+}
+
+.match-card p {
+  margin: 12px 0;
+}
+
+.match-card button {
+  margin-top: 15px;
+}
